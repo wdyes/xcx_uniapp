@@ -1,4 +1,4 @@
- npm install -g @vue/cli
+npm install -g @vue/cli
 创建uni-app项目
 使用以下命令创建uni-app项目（使用Vue 2语法）：
 vue create -p dcloudio/uni-preset-vue my-project
